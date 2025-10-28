@@ -1,0 +1,140 @@
+/* General Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #1f2937;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links a {
+  display: inline-block;
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 40px;
+  background-color: #1f2937;
+  color: white;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: #d1d5db;
+  margin-bottom: 20px;
+}
+
+.hero-text button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #3882f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.hero-image img {
+  width: 400px;
+  border-radius: 8px;
+}
+
+/* Info Section */
+.info {
+  text-align: center;
+  padding: 60px 40px;
+}
+
+.info h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.info-boxes {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.box {
+  width: 200px;
+  padding: 20px;
+  border: 2px solid #3882f6;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+/* Testimonial Section */
+.testimonial {
+  background-color: #e5e7eb;
+  padding: 60px 40px;
+  text-align: center;
+  font-style: italic;
+  font-size: 24px;
+}
+
+.author {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+/* Call to Action Section */
+.cta {
+  padding: 60px 40px;
+}
+
+.cta-box {
+  background-color: #3882f6;
+  color: white;
+  padding: 40px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cta-box button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: white;
+  color: #3882f6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Footer */
+.footer {
+  background-color: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.nav-links{
+  display: flex;
+  gap: 20px;
+}
